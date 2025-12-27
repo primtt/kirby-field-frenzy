@@ -1,0 +1,43 @@
+{
+  "$GMProject":"v1",
+  "%Name":"kirby field frenzy+",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2024.14.2.213",
+  },
+  "name":"kirby field frenzy+",
+  "resources":[
+    {"id":{"name":"obj_control","path":"objects/obj_control/obj_control.yy",},},
+    {"id":{"name":"obj_HitNumber","path":"objects/obj_HitNumber/obj_HitNumber.yy",},},
+    {"id":{"name":"obj_hole","path":"objects/obj_hole/obj_hole.yy",},},
+    {"id":{"name":"obj_mole","path":"objects/obj_mole/obj_mole.yy",},},
+    {"id":{"name":"obj_score","path":"objects/obj_score/obj_score.yy",},},
+    {"id":{"name":"rm_game","path":"rooms/rm_game/rm_game.yy",},},
+    {"id":{"name":"scr_CreateMole","path":"scripts/scr_CreateMole/scr_CreateMole.yy",},},
+    {"id":{"name":"spr_background","path":"sprites/spr_background/spr_background.yy",},},
+    {"id":{"name":"spr_gozyarasa","path":"sprites/spr_gozyarasa/spr_gozyarasa.yy",},},
+    {"id":{"name":"spr_hole","path":"sprites/spr_hole/spr_hole.yy",},},
+    {"id":{"name":"spr_zombiceviz","path":"sprites/spr_zombiceviz/spr_zombiceviz.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"rm_game","path":"rooms/rm_game/rm_game.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
